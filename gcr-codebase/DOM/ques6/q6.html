@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Q6 - Real-Time Table Filter</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 600px; margin: 40px auto; }
+    input { width: 100%; padding: 8px; margin-bottom: 14px; box-sizing: border-box; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { border: 1px solid #ccc; padding: 10px; text-align: left; }
+    th { background: #f2f2f2; }
+    #noResultsRow { display: none; text-align: center; font-style: italic; color: #666; }
+  </style>
+</head>
+<body>
+  <h2>Student Directory</h2>
+  <input type="text" id="searchInput" placeholder="Search by Name, Branch, or CGPA...">
+
+  <table>
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Branch</th>
+        <th>CGPA</th>
+      </tr>
+    </thead>
+    <tbody id="studentTableBody">
+      <tr><td>Aarav Sharma</td><td>Computer Science</td><td>9.1</td></tr>
+      <tr><td>Priya Verma</td><td>Electronics</td><td>8.7</td></tr>
+      <tr><td>Rohan Gupta</td><td>Mechanical</td><td>8.2</td></tr>
+      <tr><td>Ananya Singh</td><td>Information Technology</td><td>9.4</td></tr>
+      <tr><td>Vikram Patel</td><td>Civil</td><td>7.9</td></tr>
+      <tr id="noResultsRow"><td colspan="3">No results found</td></tr>
+    </tbody>
+  </table>
+
+  <script src="q6.js"></script>
+</body>
+</html>
