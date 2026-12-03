@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Team Directory</title>
+    <style>
+        body { font-family: Arial; padding: 20px; }
+        .department { border: 1px solid gray; padding: 15px; margin: 15px; }
+        .employee { padding: 10px; cursor: pointer; }
+        .contact { display: none; color: blue; }
+        .highlight { background: lightyellow; }
+        button { padding: 8px; margin: 10px; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Our Team Directory</h1>
+    </header>
+
+    <main>
+        <section class="department">
+            <h2 class="departmentName">Development Department</h2>
+            <div class="team">
+                <div class="employee" data-manager="none">Rahul - Manager</div>
+                <p class="contact">Email: rahul@example.com</p>
+
+                <div class="employee" data-manager="Rahul">Amit - Developer</div>
+                <p class="contact">Email: amit@example.com</p>
+
+                <div class="employee" data-manager="Rahul">Priya - Developer</div>
+                <p class="contact">Email: priya@example.com</p>
+            </div>
+        </section>
+
+        <section class="department">
+            <h2 class="departmentName">Testing Department</h2>
+            <div class="team">
+                <div class="employee" data-manager="none">Neha - Manager</div>
+                <p class="contact">Email: neha@example.com</p>
+
+                <div class="employee" data-manager="Neha">Ravi - Tester</div>
+                <p class="contact">Email: ravi@example.com</p>
+
+                <div class="employee" data-manager="Neha">Karan - Tester</div>
+                <p class="contact">Email: karan@example.com</p>
+            </div>
+        </section>
+
+        <button id="randomEmployee">Select Random Employee</button>
+        <button id="collapse">Collapse Teams</button>
+        <button id="expand">Expand Teams</button>
+    </main>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="q5.js"></script>
+</body>
+</html>

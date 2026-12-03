@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive FAQ</title>
+    <style>
+        body { font-family: Arial; padding: 20px; }
+        .faq { border: 1px solid gray; padding: 15px; margin: 10px; }
+        .answer { display: none; }
+        .question { cursor: pointer; }
+        input { padding: 8px; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Frequently Asked Questions</h1>
+    </header>
+
+    <main>
+        <section class="faq">
+            <h3 class="question">1. What is HTML?</h3>
+            <div class="answer">
+                <p>HTML is used to create web pages.</p>
+                <input type="text" placeholder="Write your answer">
+            </div>
+        </section>
+
+        <section class="faq">
+            <h3 class="question">2. What is CSS?</h3>
+            <div class="answer">
+                <p>CSS is used to style web pages.</p>
+                <input type="text" placeholder="Write your answer">
+            </div>
+        </section>
+
+        <section class="faq">
+            <h3 class="question">3. What is JavaScript?</h3>
+            <div class="answer">
+                <p>JavaScript adds functionality to web pages.</p>
+                <input type="text" placeholder="Write your answer">
+            </div>
+        </section>
+
+        <section class="faq">
+            <h3 class="question">4. What is jQuery?</h3>
+            <div class="answer">
+                <p>jQuery is a JavaScript library.</p>
+                <input type="text" placeholder="Write your answer">
+            </div>
+        </section>
+
+        <section class="faq">
+            <h3 class="question">5. What is Bootstrap?</h3>
+            <div class="answer">
+                <p>Bootstrap is a CSS framework.</p>
+                <input type="text" placeholder="Write your answer">
+            </div>
+        </section>
+    </main>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="q3.js"></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Highlight</title>
+    <style>
+        body { font-family: Arial; padding: 20px; }
+        .product {
+            border: 1px solid gray;
+            padding: 15px;
+            margin: 10px;
+            width: 250px;
+        }
+        .highlight { background-color: lightyellow; }
+        .selected { color: red; font-weight: bold; }
+        .discount { border: 2px solid green; }
+        .details { display: none; color: blue; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Our Products</h1>
+    </header>
+
+    <main>
+        <section class="product" data-stock="yes">
+            <h3>Laptop</h3>
+            <p>Price: ₹50,000</p>
+            <p class="details">Powerful laptop with 16GB RAM.</p>
+            <button class="favorite">♡ Favorite</button>
+        </section>
+
+        <section class="product discount" data-stock="yes" data-discount="20">
+            <h3>Mobile Phone</h3>
+            <p>Price: ₹20,000</p>
+            <p class="details">Latest smartphone with great camera.</p>
+            <button class="favorite">♡ Favorite</button>
+        </section>
+
+        <section class="product" data-stock="no">
+            <h3>Headphones</h3>
+            <p>Price: ₹2,000</p>
+            <p class="details">Wireless noise-cancelling headphones.</p>
+            <button class="favorite">♡ Favorite</button>
+        </section>
+
+        <section class="product discount" data-stock="yes" data-discount="10">
+            <h3>Smart Watch</h3>
+            <p>Price: ₹5,000</p>
+            <p class="details">Smart watch with fitness tracking.</p>
+            <button class="favorite">♡ Favorite</button>
+        </section>
+
+        <section class="product" data-stock="yes">
+            <h3>Keyboard</h3>
+            <p>Price: ₹1,500</p>
+            <p class="details">Comfortable mechanical keyboard.</p>
+            <button class="favorite">♡ Favorite</button>
+        </section>
+    </main>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="q2.js"></script>
+</body>
+</html>

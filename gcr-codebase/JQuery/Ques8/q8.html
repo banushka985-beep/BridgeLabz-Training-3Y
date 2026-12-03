@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Admin Panel</title>
+    <style>
+        body { font-family: Arial; padding: 20px; }
+        .post { border: 1px solid gray; padding: 15px; margin: 10px; }
+        .tag { color: blue; font-size: 14px; }
+        button { padding: 10px; margin: 5px; }
+        .highlight { background-color: lightyellow; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Blog Admin Panel</h1>
+    </header>
+
+    <main>
+        <section id="posts">
+            <article class="post">
+                <h2>Learning HTML</h2>
+                <p>HTML is used to create web pages.</p>
+            </article>
+
+            <article class="post">
+                <h2>Learning CSS</h2>
+                <p>CSS makes websites attractive.</p>
+            </article>
+
+            <article class="post">
+                <h2>JavaScript Basics</h2>
+                <p>JavaScript adds interactivity to websites.</p>
+            </article>
+
+            <article class="post">
+                <h2>Introduction to jQuery</h2>
+                <p>jQuery makes JavaScript easier.</p>
+            </article>
+
+            <article class="post">
+                <h2>Web Development</h2>
+                <p>Learn HTML, CSS and JavaScript.</p>
+            </article>
+        </section>
+
+        <button id="addPost">Add New Post</button>
+        <button id="featuredPost">Prepend Featured Post</button>
+        <button id="removePost">Remove Last Post</button>
+        <button id="addTags">Add Tags</button>
+        <button id="highlight">Highlight JavaScript Posts</button>
+    </main>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="q8.js"></script>
+</body>
+</html>

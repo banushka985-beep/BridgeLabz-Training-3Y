@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multi jQuery Dashboard</title>
+    <style>
+        body { font-family: Arial; padding: 20px; }
+        .widget { border: 1px solid gray; padding: 20px; margin: 10px; }
+        .active { background-color: lightgreen; }
+        #modal {
+            display: none;
+            background: lightyellow;
+            padding: 20px;
+            border: 1px solid black;
+        }
+        .tooltip {
+            color: blue;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Dashboard</h1>
+    </header>
+
+    <main>
+        <section class="widget" id="widget1">
+            <h2>Widget 1</h2>
+            <p>Welcome to the dashboard.</p>
+        </section>
+
+        <section class="widget" id="widget2">
+            <h2>Widget 2</h2>
+            <p>Check your notifications.</p>
+        </section>
+
+        <section class="widget" id="widget3">
+            <h2>Widget 3</h2>
+            <p>View your latest updates.</p>
+        </section>
+
+        <section class="widget" id="widget4">
+            <h2>Widget 4</h2>
+            <p>Manage your account.</p>
+        </section>
+
+        <section class="widget" id="widget5">
+            <h2>Widget 5</h2>
+            <p>Explore more features.</p>
+        </section>
+
+        <button id="showModal">Show Notification</button>
+
+        <div id="modal">
+            <p>You have a new notification!</p>
+            <button id="closeModal">Close</button>
+        </div>
+
+        <p class="tooltip" title="This is a helpful tooltip">
+            Hover here to see tooltip
+        </p>
+    </main>
+
+    <!-- First jQuery version -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <!-- Second jQuery version -->
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+
+    <script src="q9.js"></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Courses</title>
+    <style>
+        body { font-family: Arial; padding: 20px; }
+        .course { padding: 12px; border: 1px solid gray; margin: 8px; }
+        input { padding: 10px; width: 250px; }
+        button { padding: 10px; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Available Courses</h1>
+    </header>
+
+    <main>
+        <input type="text" id="search" placeholder="Search courses...">
+        <button id="clear">Clear Search</button>
+
+        <p id="count">Total Courses: 5</p>
+
+        <section id="courseList">
+            <article class="course">Java Programming</article>
+            <article class="course">Python Programming</article>
+            <article class="course">Web Development</article>
+            <article class="course">Data Structures</article>
+            <article class="course">Database Management</article>
+        </section>
+    </main>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="q7.js"></script>
+</body>
+</html>
