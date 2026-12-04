@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multi API Dashboard</title>
+    <style>
+        body { font-family: Arial; padding: 20px; }
+        .card {
+            display: inline-block;
+            border: 1px solid gray;
+            padding: 25px;
+            margin: 10px;
+            width: 150px;
+            text-align: center;
+        }
+        .skeleton {
+            background: lightgray;
+            color: transparent;
+            padding: 10px;
+        }
+        #warning { color: red; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Admin Dashboard</h1>
+    </header>
+
+    <main>
+        <p id="warning"></p>
+
+        <section id="dashboard">
+            <article class="card">
+                <h2>Total Users</h2>
+                <p id="users" class="skeleton">Loading...</p>
+            </article>
+
+            <article class="card">
+                <h2>Total Orders</h2>
+                <p id="orders" class="skeleton">Loading...</p>
+            </article>
+
+            <article class="card">
+                <h2>Total Products</h2>
+                <p id="products" class="skeleton">Loading...</p>
+            </article>
+        </section>
+    </main>
+
+    <script src="q4.js"></script>
+</body>
+</html>

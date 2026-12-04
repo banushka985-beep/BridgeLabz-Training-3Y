@@ -1,0 +1,34 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "title": "Complete Java Assignment",
+      "priority": "high",
+      "completed": false
+    },
+    {
+      "id": "2",
+      "title": "Practice HTML",
+      "priority": "low",
+      "completed": true
+    },
+    {
+      "id": "3",
+      "title": "Learn jQuery AJAX",
+      "priority": "medium",
+      "completed": false
+    },
+    {
+      "id": "4",
+      "title": "Prepare for Exam",
+      "priority": "high",
+      "completed": true
+    },
+    {
+      "id": "5",
+      "title": "Revise CSS",
+      "priority": "low",
+      "completed": false
+    }
+  ]
+}
